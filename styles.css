@@ -1,0 +1,57 @@
+/* Font */
+.font{
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  color: white;
+}
+/* Shared styles */
+.max-width{
+  max-width: 1600px;
+}
+.display-flex{
+  display: flex;
+}
+.gradient{
+  color: linear;
+}
+.btn{
+  border: 1px #412567 solid;
+  border-radius: 10000px;
+  background:linear-gradient(45deg, #F7E93F, #FB09B4, #9100F8);
+  padding: 16px 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  height: 44px;
+}
+/* header */
+.menu{
+  justify-content: space-between;
+  align-items: center;
+  background-color: #412567;
+  height: 92px;
+}
+nav ul{
+  text-decoration: none;
+  list-style: none;
+  align-items: center;
+  /* justify-content: space-between; */
+  gap: 32px;
+}
+nav h2{
+  font-size: 2rem;
+  font-weight: 700;
+}
+.wave{
+  color: burlywood;
+}
+.btn i{
+  margin: 5px;
+}
+/* hero */
+.hero{
+  background-image: url(./assets/hero-bg.png);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  height: 760px;
+}
