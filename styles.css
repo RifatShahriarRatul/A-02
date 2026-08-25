@@ -90,3 +90,24 @@ nav h2{
 .ratings p{
   color: white;
 }
+
+
+/* choose */
+.choose{
+  background-color: #230E3D;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 30px;
+}
+.choose-card{
+  background-color: #351165;
+  padding:40px ;
+  border: 1px #351165 solid;
+  border-radius: 40px;
+}
+.choose-card2{
+  padding: 107px 40px;
+}
+.choose h1{
+  padding-bottom: 0;
+}
