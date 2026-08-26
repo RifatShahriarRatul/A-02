@@ -49,6 +49,9 @@ nav h2{
 .btn i{
   margin: 5px;
 }
+.ham{
+  display: none;
+}
 
 
 /* hero */
@@ -147,4 +150,94 @@ footer{
 }
 footer ul{
   align-items: center;
+}
+
+
+@media screen and (max-width : 576px){
+  .max-width{
+    max-width: 440px;
+  }
+
+  /* header */
+  .menu-items{
+    display: none;
+  }
+  .ham{
+    display:block;
+  }
+
+  /* hero */
+  .hero{
+    padding: 0 20px;
+  }
+  .hero-circle{
+    position: relative;
+    top:-50px;
+    width: 50%;
+  }
+  .microphone{
+    position: relative;
+    top:-180px ;
+  }
+  .hero-card{
+    position: relative;
+    top: -100px;
+  }
+
+  /* About */
+  .about{
+    padding: 0px 20px 40px;
+  }
+  .about h1{
+    font-size: 2.5rem;
+  }
+  .about p{
+    font-size: 1rem;
+  }
+  .ratings{
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  /* choose */
+  .choose{
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  .choose h1{
+    font-size: 2rem;
+  }
+
+
+  /* featured */
+  .episode{
+    padding: 40px 20px;
+  }
+  .episode h1{
+    font-size: 2rem;
+  }
+  .episodes{
+    flex-direction: column;
+  }
+
+  /* host */
+  .host{
+    padding: 40px 20px;
+  }
+  .host-card{
+    flex-direction: column;
+    text-align: center;
+  }
+  .host-icons{
+     justify-content: center;
+  }
+
+  /* footer */
+  footer{
+    padding: 40px 20px;
+  }
+  footer ul{
+    flex-wrap: wrap;
+  }
 }
